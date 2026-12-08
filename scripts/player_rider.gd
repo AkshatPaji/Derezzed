@@ -3,7 +3,7 @@ extends CharacterBody2D
 const SPEED := 180.0
 const BIKE_COLOR := Color("#00d9ff")
 
-var direction := Vector2.UP
+var direction := Vector2.ZERO
 
 
 func _ready() -> void:
