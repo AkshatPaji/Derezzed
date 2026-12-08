@@ -1,6 +1,6 @@
 extends CharacterBody2D
 
-const SPEED := 180.0
+const SPEED := 200.0
 var direction := Vector2.RIGHT
 
 
