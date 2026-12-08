@@ -1,11 +1,11 @@
 extends Node2D
 
-const SCREEN_SIZE := Vector2(1152, 648)
-const ARENA := Rect2(25, 25, 1102, 598)
+const WORLD_SIZE := Vector2(3000, 1800)
+const ARENA := Rect2(25, 25, 2950, 1750)
 const GRID_SIZE := 32
 
 func _draw() -> void:
-	draw_rect(Rect2(Vector2.ZERO, SCREEN_SIZE), Color("#05070d"), true)
+	draw_rect(Rect2(Vector2.ZERO, WORLD_SIZE), Color("#05070d"), true)
 
 	draw_rect(ARENA, Color("07111d"), true)
 

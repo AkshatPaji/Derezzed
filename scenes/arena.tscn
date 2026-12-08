@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://bkxqwq4oj44h0"]
 
-[ext_resource type="Script" uid="uid://cedfmralmud21" path="res://scripts/main.gd" id="1_o5qli"]
+[ext_resource type="Script" uid="uid://b5mmwwjledgt2" path="res://scripts/arena.gd" id="1_e05a3"]
 
 [node name="Arena" type="Node2D" unique_id=1644959303]
-script = ExtResource("1_o5qli")
+script = ExtResource("1_e05a3")

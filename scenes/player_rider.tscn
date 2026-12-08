@@ -4,3 +4,5 @@
 
 [node name="PlayerRider" type="CharacterBody2D" unique_id=602091993]
 script = ExtResource("1_jqwmh")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=376118323]
