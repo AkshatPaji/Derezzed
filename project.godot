@@ -11,14 +11,14 @@ config_version=5
 [application]
 
 config/name="Derezzed"
-run/main_scene="uid://bkxqwq4oj44h0"
+run/main_scene="uid://cd3dt8hox3y4p"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://icon.svg"
 
 [display]
 
 window/stretch/mode="canvas_items"
-window/stretch/aspect="expand"
+window/stretch/scale_mode="integer"
 
 [physics]
 
