@@ -1,9 +1,7 @@
 extends CharacterBody2D
 
 const SPEED := 180.0
-const BIKE_COLOR := Color("#00d9ff")
-
-var direction := Vector2.ZERO
+var direction := Vector2.RIGHT
 
 
 func _ready() -> void:
@@ -22,8 +20,3 @@ func _physics_process(_delta: float) -> void:
 	velocity = direction * SPEED
 	rotation = direction.angle()
 	move_and_slide()
-
-func _draw() -> void:
-	draw_rect(Rect2(Vector2(-15, -12), Vector2(30, 20)), BIKE_COLOR, true)
-
-	draw_rect(Rect2(Vector2(4.0, -5.0), Vector2(6.0, 6.0)), Color("#eaffff"), true)
