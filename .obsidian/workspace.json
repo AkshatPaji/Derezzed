@@ -210,6 +210,7 @@
   },
   "active": "b6a264233ae7e599",
   "lastOpenFiles": [
+    "scenes/player_rider.tscn3748110343.tmp",
     "scenes/arena.gd.uid",
     "scenes/arena.gd",
     "scripts/player_rider.gd2230519981.tmp",
@@ -220,7 +221,6 @@
     "scenes/main.tscn",
     "scenes/game.tscn1582060747.tmp",
     "scenes/game.tscn",
-    "scenes/playerrider.tscn",
     "addons/godot_super-wakatime/README.md",
     "icon.svg",
     "Game Plan.md",

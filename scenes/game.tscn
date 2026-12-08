@@ -8,3 +8,4 @@
 [node name="Arena" parent="." unique_id=1644959303 instance=ExtResource("1_uwrxv")]
 
 [node name="PlayerRider" parent="." unique_id=602091993 instance=ExtResource("1_yqjtg")]
+position = Vector2(1500, 900)
