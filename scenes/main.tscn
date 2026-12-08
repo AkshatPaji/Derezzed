@@ -1,7 +1,7 @@
-[gd_scene format=3 uid="uid://cd3dt8hox3y4p"]
+[gd_scene format=3 uid="uid://cu8jq5itowh0l"]
 
-[ext_resource type="PackedScene" uid="uid://bkxqwq4oj44h0" path="res://scenes/arena.tscn" id="1_o5qli"]
+[ext_resource type="PackedScene" uid="uid://cd3dt8hox3y4p" path="res://scenes/game.tscn" id="1_o5qli"]
 
-[node name="Main" type="Node2D" unique_id=761415020]
+[node name="Main" type="Node2D" unique_id=1676877938]
 
-[node name="Arena" parent="." unique_id=1644959303 instance=ExtResource("1_o5qli")]
+[node name="Game" parent="." unique_id=761415020 instance=ExtResource("1_o5qli")]
