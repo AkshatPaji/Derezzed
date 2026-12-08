@@ -1,21 +1,31 @@
 extends CharacterBody2D
 
 const SPEED := 200.0
-var direction := Vector2.RIGHT
 
+var direction := Vector2.ZERO
+var queued_direction := Vector2.ZERO
 
 func _ready() -> void:
 	motion_mode = CharacterBody2D.MOTION_MODE_FLOATING
 
+func _unhandled_input(event: InputEvent) -> void:
+	if event.is_action_pressed("turn_up"):
+		queued_direction = Vector2.UP
+	elif event.is_action_pressed("turn_down"):
+		queued_direction = Vector2.DOWN
+	elif event.is_action_pressed("turn_left"):
+		queued_direction = Vector2.LEFT
+	elif event.is_action_pressed("turn_right"):
+		queued_direction = Vector2.RIGHT
+
+
+func _queued_turn(new_direction: Vector2) -> void:
+	if new_direction != -direction:
+		new_direction = queued_direction
+
 func _physics_process(_delta: float) -> void:
-	if Input.is_action_pressed("turn_up") and direction != Vector2.DOWN:
-		direction = Vector2.UP
-	elif Input.is_action_pressed("turn_down") and direction != Vector2.UP:
-		direction = Vector2.DOWN
-	elif Input.is_action_pressed("turn_left") and direction != Vector2.RIGHT:
-		direction = Vector2.LEFT
-	elif Input.is_action_pressed("turn_right") and direction != Vector2.LEFT:
-		direction = Vector2.RIGHT
+	if queued_direction != -direction:
+		direction = queued_direction
 
 	velocity = direction * SPEED
 	rotation = direction.angle()
