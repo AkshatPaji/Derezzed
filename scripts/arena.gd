@@ -17,4 +17,4 @@ func _draw() -> void:
 	for y in range(int(ARENA.position.y + GRID_SIZE), int(ARENA.end.y), GRID_SIZE):
 		draw_line(Vector2(ARENA.position.x, y), Vector2(ARENA.end.x, y), Color("#00d9ff"))
 
-	draw_rect(ARENA, Color("#00d9ff"), false, 4.0, true)
+	draw_rect(ARENA, Color("#00d9ff"), false, 8.0, true)

@@ -2,21 +2,17 @@
 
 [ext_resource type="Script" uid="uid://b5mmwwjledgt2" path="res://scripts/arena.gd" id="1_e05a3"]
 
-[sub_resource type="SegmentShape2D" id="SegmentShape2D_uwwug"]
-a = Vector2(25, 25)
-b = Vector2(2975, 25)
+[sub_resource type="RectangleShape2D" id="TopWallShape"]
+size = Vector2(3110, 186)
 
-[sub_resource type="SegmentShape2D" id="SegmentShape2D_jpdic"]
-a = Vector2(25, 1775)
-b = Vector2(2995, 1775)
+[sub_resource type="RectangleShape2D" id="BottomWallShape"]
+size = Vector2(3100, 150)
 
-[sub_resource type="SegmentShape2D" id="SegmentShape2D_w343b"]
-a = Vector2(25, 25)
-b = Vector2(25, 1775)
+[sub_resource type="RectangleShape2D" id="LeftWallShape"]
+size = Vector2(142.57474, 1943)
 
-[sub_resource type="SegmentShape2D" id="SegmentShape2D_p3ca1"]
-a = Vector2(2975, 25)
-b = Vector2(2975, 1775)
+[sub_resource type="RectangleShape2D" id="RightWallShape"]
+size = Vector2(151, 1857)
 
 [node name="Arena" type="Node2D" unique_id=1644959303]
 script = ExtResource("1_e05a3")
@@ -24,13 +20,18 @@ script = ExtResource("1_e05a3")
 [node name="BoundaryBody" type="StaticBody2D" parent="." unique_id=66991242]
 
 [node name="TopWall" type="CollisionShape2D" parent="BoundaryBody" unique_id=690175903]
-shape = SubResource("SegmentShape2D_uwwug")
+position = Vector2(1576, -72)
+shape = SubResource("TopWallShape")
 
 [node name="BottomWall" type="CollisionShape2D" parent="BoundaryBody" unique_id=1657660897]
-shape = SubResource("SegmentShape2D_jpdic")
+position = Vector2(1429, 1854)
+shape = SubResource("BottomWallShape")
 
 [node name="LeftWall" type="CollisionShape2D" parent="BoundaryBody" unique_id=966413726]
-shape = SubResource("SegmentShape2D_w343b")
+position = Vector2(-50.385155, 807.5)
+scale = Vector2(1.0045937, 1)
+shape = SubResource("LeftWallShape")
 
 [node name="RightWall" type="CollisionShape2D" parent="BoundaryBody" unique_id=1302723015]
-shape = SubResource("SegmentShape2D_p3ca1")
+position = Vector2(3055, 949)
+shape = SubResource("RightWallShape")

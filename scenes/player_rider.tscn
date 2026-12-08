@@ -3,14 +3,13 @@
 [ext_resource type="Script" uid="uid://bwmetqtilftfp" path="res://scripts/player_rider.gd" id="1_jqwmh"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_p3ca1"]
-size = Vector2(125, 37)
+size = Vector2(232, 72)
 
 [node name="PlayerRider" type="CharacterBody2D" unique_id=602091993]
 script = ExtResource("1_jqwmh")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=949799682]
-position = Vector2(-0.5, -0.5)
-scale = Vector2(2, 2)
+position = Vector2(-34, -0.5)
 shape = SubResource("RectangleShape2D_p3ca1")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=376118323]
@@ -22,6 +21,7 @@ limit_bottom = 1800
 limit_smoothed = true
 
 [node name="Visuals" type="Node2D" parent="." unique_id=1432604372]
+position = Vector2(-33.5, 0)
 scale = Vector2(2, 2)
 
 [node name="RearWheel" type="Polygon2D" parent="Visuals" unique_id=189208183]
