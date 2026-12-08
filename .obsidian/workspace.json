@@ -1,0 +1,229 @@
+{
+  "main": {
+    "id": "879e97eef844a7c7",
+    "type": "split",
+    "children": [
+      {
+        "id": "b751d2c0b7491aa1",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "42f4ccc9d1108754",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Game Plan.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Game Plan"
+            }
+          }
+        ]
+      },
+      {
+        "id": "6802c872fefe20c1",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b6a264233ae7e599",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Game Plan.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Game Plan"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "000f894e01083505",
+    "type": "split",
+    "children": [
+      {
+        "id": "3aefe3bf31384788",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "cd7944e96d15ffa9",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "e2b18dadc40b2dc3",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "f1d17f08e6fbbcc6",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "39d6bf0fa110cf7d",
+    "type": "split",
+    "children": [
+      {
+        "id": "6722848ee0122145",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5276b9b7298517aa",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "testing hsjhjhehfefwsfsdfsefd.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "c9f4fc74fd08d675",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "testing hsjhjhehfefwsfsdfsefd.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "c66b1a0271947164",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "08baaf6cc2144b16",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "82d1e7991f7d2499",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "testing hsjhjhehfefwsfsdfsefd.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "b6a264233ae7e599",
+  "lastOpenFiles": [
+    "scripts/main.gd703304983.tmp",
+    "project.godot687626132.tmp",
+    "scripts/main.gd.uid",
+    "scripts/main.gd",
+    "assets/Font/new_label_settings.tres",
+    "assets/Font/PressStart2P-Regular.ttf",
+    "assets/Font/PressStart2P-Regular.ttf.import",
+    "assets/Font",
+    "assets",
+    "addons/godot_super-wakatime/utils.gd.uid",
+    "addons/godot_super-wakatime/utils.gd",
+    "addons/godot_super-wakatime/README.md",
+    "icon.svg",
+    "Game Plan.md",
+    "Welcome.md"
+  ]
+}
